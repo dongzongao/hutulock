@@ -1478,5 +1478,42 @@
       "p99_latency_us": 1,
       "p999_latency_us": 3
     }
+  },
+  {
+    "timestamp": "2026-12-20T04:37:58.312338857Z",
+    "commit": "3d1e87e7349b56dfdd6b2a8ea7008c532a21bed4",
+    "read_test": {
+      "threads": 100,
+      "duration_ms": 30074,
+      "total_ops": 278481,
+      "failed_ops": 0,
+      "qps": 9260,
+      "p50_latency_us": 0,
+      "p95_latency_us": 0,
+      "p99_latency_us": 1,
+      "p999_latency_us": 2
+    },
+    "write_test": {
+      "threads": 50,
+      "duration_ms": 30002,
+      "total_ops": 0,
+      "failed_ops": 74574832,
+      "qps": 0,
+      "p50_latency_us": 0,
+      "p95_latency_us": 0,
+      "p99_latency_us": 0,
+      "p999_latency_us": 0
+    },
+    "mixed_test": {
+      "threads": 100,
+      "duration_ms": 30057,
+      "total_ops": 275995,
+      "failed_ops": 30718,
+      "qps": 9182,
+      "p50_latency_us": 0,
+      "p95_latency_us": 1,
+      "p99_latency_us": 2,
+      "p999_latency_us": 4
+    }
   }
 ]
